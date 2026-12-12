@@ -1,25 +1,29 @@
 package model;
 
 public class Aluno {
-
+    //Atributos
     private String nome;
-    private String data_nasc;
     private String turma;
     private String numero;
+    private String matricula;
 
-    //CONSTRUTOR
-    public Aluno (String nome, String data_nasc) {
+    //Contrutor com parametros
+
+    public Aluno(String nome, String turma, String numero, String matricula) {
 
         this.nome = nome;
-        this.data_nasc = data_nasc;
+        this.turma = turma;
+        this.numero = numero;
+        this.matricula = matricula;
+
     }
 
-    //Contrutor vazio
+    //Contrutor sem parametros
     public Aluno() {
 
     }
 
-    //Getters e Setters
+    //getters e setters
 
     public String getNome() {
         return this.nome;
@@ -27,14 +31,6 @@ public class Aluno {
 
     public void setNome(String nome) {
         this.nome = nome;
-    }
-
-    public String getData_nasc() {
-        return this.data_nasc;
-    }
-
-    public void setData_nasc(String dataNasc) {
-        this.data_nasc = dataNasc;
     }
 
     public String getTurma() {
@@ -53,4 +49,14 @@ public class Aluno {
         this.numero = numero;
     }
 
-};
+    public String getMatricula() {
+        return this.matricula;
+    }
+
+    public void setMatricula(String matricula) {
+        this.matricula = matricula;
+    }
+
+
+
+}

@@ -2,27 +2,29 @@ package model;
 
 public class Livro {
 
+    //Atributos
     private String titulo;
-    private String autor;
     private String editora;
-    private String dataPub;
-    private String genero;
-    private boolean disponivel;
+    private String autor;
+    private String id;
 
-    //CONSTRUTOR
-    public Livro (String titulo, String autor) {
+    //Contrutor com parametros
+
+    public Livro(String titulo, String editora, String autor, String id) {
 
         this.titulo = titulo;
+        this.editora = editora;
         this.autor = autor;
+        this.id = id;
+
     }
 
-    //Contrutor vazio
+    //Contrutor sem parametros
     public Livro() {
-        this.disponivel = true;
 
     }
 
-    //Getters e Setters
+    //getters e setters
 
     public String getTitulo() {
         return this.titulo;
@@ -30,14 +32,6 @@ public class Livro {
 
     public void setTitulo(String titulo) {
         this.titulo = titulo;
-    }
-
-    public String getAutor() {
-        return this.autor;
-    }
-
-    public void setAutor(String autor) {
-        this.autor = autor;
     }
 
     public String getEditora() {
@@ -48,28 +42,21 @@ public class Livro {
         this.editora = editora;
     }
 
-    public String getDataPub() {
-        return this.dataPub;
+    public String getAutor() {
+        return this.autor;
     }
 
-    public void setDataPub(String dataPub) {
-        this.dataPub = dataPub;
+    public void setAutor(String autor) {
+        this.autor = autor;
     }
 
-    public String getGenero() {
-        return this.genero;
+    public String getId() {
+        return this.id;
     }
 
-    public void setGenero(String genero) {
-        this.genero = genero;
+    public void setId(String id) {
+        this.id = id;
     }
 
-    public boolean isDisponivel() {
-        return this.disponivel;
-    }
 
-    public void setDisponivel(boolean disponivel) {
-        this.disponivel = disponivel;
-    }
-
-};
+}
